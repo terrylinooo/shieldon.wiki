@@ -8,14 +8,10 @@
 - A new page in firewall panel - operation status - which shows how many requests have been blocked by components and filters in current data circle.
 - Add new checking rule in TrustedBot component - now, TrustedBot can identify fake search engine bots and block them in current data circle.
 
-![image](https://user-images.githubusercontent.com/11989371/72684607-0871fd80-3b1d-11ea-9100-6e8612843a26.png)
-
 - Add system information: CPU and memory usage in notification messages.
 - Fix bug: Pass command to Iptables firewall when a user reached the `Deny Attempts` limit not working.
 - Add new translation strings.
 - Add `BashScriptTest` class for unit testing the bash script.
-
-![](https://i.imgur.com/pc3xI00.jpg)
 
 ### 0.1.6
 
