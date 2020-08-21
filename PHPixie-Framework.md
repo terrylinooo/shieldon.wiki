@@ -30,16 +30,16 @@ require_once(__DIR__.'/../vendor/autoload.php');
 ```
 Add the following code:
 
+Example:
 ```php
 // Implement Shieldon Firewall.
 $shieldon = new \Shieldon\Firewall\Integration\Bootstrap();
 $shieldon->run();
 ```
 
-The first parameter is the directory where the Shieldon Firewall will generate its data and logs in. The second parameter is a URL that can allow you to access the firewall panel.
-
 So, your `index.php` will look like this:
 
+Example:
 ```php
 <?php
 
