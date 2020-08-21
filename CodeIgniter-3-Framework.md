@@ -1,5 +1,3 @@
-# CodeIgniter 3
-
 CodeIgniter 3 is a light-weight MVC framework. In this guide, I will share with you the tips for implementing Shieldon Firewall on your CodeIgniter application.
 
 ![Firewall in CodeIgniter Framework](https://shieldon.io/images/home/codeigniter-framework-firewall.png)
