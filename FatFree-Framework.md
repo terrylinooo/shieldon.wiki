@@ -1,5 +1,3 @@
-# Fat-Free
-
 Not like other frameworks, Fat-Free is an extremely light-weight PHP framework.
 
 ![Firewall in FatFree Framework](https://shieldon.io/images/home/fatfree-framework-firewall.png)
