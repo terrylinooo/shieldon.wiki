@@ -151,7 +151,7 @@ If you use *intergation class*, the code will look like this:
 
 2-2
 ```php
-'firewall' => \Shieldon\Firewall\Intergation\Laravel::class,
+'firewall' => \Shieldon\Firewall\Integration\Laravel::class,
 ```
 
 #### 3.  Defind a Route for Firewall Panel.
