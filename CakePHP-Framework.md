@@ -1,5 +1,3 @@
-# CakePHP
-
 CakePHP is an open-source web framework, following the MVC approach, which is one of the most popular frameworks in the PHP community.
 
 This guide has been tested successfully in version `3.8`, I think it can be used older versions as well.
