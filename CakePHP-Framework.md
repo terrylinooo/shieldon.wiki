@@ -50,7 +50,7 @@ Example:
 /**
  * Define the route for the firewall panel.
  */
-$routes->connect('/firewall/panel/', [
+$routes->connect('/firewall/panel/*', [
     'controller' => 'FirewallPanel',
     'action' => 'entry'
 ]);
@@ -72,10 +72,9 @@ If you have CSRF enabled, add these lines:
 
 Example:
 ```php
-$panel->csrf(
-    '_csrfToken',
-    $this->request->getParam('_csrfToken')
-);
+$panel->csrf([
+    '_csrfToken' => $this->request->getParam('_csrfToken')
+]);
 ```
 
 The full example will look like this:
@@ -96,10 +95,9 @@ class FirewallPanelController extends AppController
         // Get into the Firewall Panel.
         $panel = new \Shieldon\Firewall\Panel();
 
-        $panel->csrf(
-            '_csrfToken',
-            $this->request->getParam('_csrfToken')
-        );
+        $panel->csrf([
+            '_csrfToken' => $this->request->getParam('_csrfToken')
+        ]);
 
         $panel->entry();
         exit;
