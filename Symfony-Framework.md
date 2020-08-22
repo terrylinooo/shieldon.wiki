@@ -104,18 +104,27 @@ use Symfony\Component\Routing\Annotation\Route;
 class FirewallPanelController extends AbstractController
 {
     /**
-     * @Route("/firewall/panel", name="firewall_panel")
+     * @Route("/firewall/panel/", name="firewall_panel")
      */
-    public function index()
+    public function panel()
     {
-        // If you have `symfony/security-csrf` installed.
-        $csrf = $this->container->get('security.csrf.token_manager');
-        $token = $csrf->refreshToken('key');
-
         $panel = new \Shieldon\Firewall\Panel();
+
+        // If your have `symfony/security-csrf` installed.
+        $csrf = $this->container->get('security.csrf.token_manager');
+        $token = $csrf->refreshToken('key')->getValue();
+
         $panel->csrf(['_token' => $token]);
         $panel->entry();
         exit;
+    }
+
+    /**
+     * @Route("/firewall/panel/{class}/{method}", name="firewall_panel_page")
+     */
+    public function page()
+    {
+        $this->panel();
     }
 }
 ```
@@ -132,4 +141,4 @@ https://yourwebsite.com/firewall/panel
 
 The default login is `shieldon_user` and `password` is `shieldon_pass`. After logging in the Firewall Panel, the first thing you need to do is to change the login and password.
 
-Shieldon Firewall will start watching your website if it get enabled in `Deamon` setting section, make sure you have set up the settings correctly.
+Shieldon Firewall will start watching your website if it get enabled in `Deamon` setting section, make sure you have set up the settings correctly.if it get enabled in `Deamon` setting section, make sure you have set up the settings correctly.
