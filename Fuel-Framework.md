@@ -1,3 +1,4 @@
+
 FuelPHP is a simple, flexible, community driven PHP web framework.
 
 ![Firewall in Fuel Framework](https://shieldon.io/images/home/fuel-framework-firewall.png)
@@ -36,8 +37,8 @@ Example:
 */
 if (isset($_SERVER['REQUEST_URI'])) {
 
-	// This directory must be writable.
-	// We put it in the `fuel/app/tmp` directory.
+    // This directory must be writable.
+    // We put it in the `fuel/app/tmp` directory.
     $storage = __DIR__ . '/tmp/shieldon_firewall';
 
     $firewall = new \Shieldon\Firewall\Firewall();
@@ -74,15 +75,15 @@ Example:
 
 ```php
 return array(
-	'_root_'  => 'welcome/index',  // The default route
-	'_404_'   => 'welcome/404',    // The main 404 route
-	
-	'hello(/:name)?' => array('welcome/hello', 'name' => 'hello'),
+    '_root_'  => 'welcome/index',  // The default route
+    '_404_'   => 'welcome/404',    // The main 404 route
+    
+    'hello(/:name)?' => array('welcome/hello', 'name' => 'hello'),
 
-	'firewall/panel(:everything)' => function () {
-		$panel = new \Shieldon\Firewall\Panel();
-		$panel->entry();
-	},
+    'firewall/panel(:everything)' => function () {
+        $panel = new \Shieldon\Firewall\Panel();
+        $panel->entry();
+    },
 );
 ```
 
