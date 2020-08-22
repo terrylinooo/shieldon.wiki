@@ -1,3 +1,4 @@
+
 In this guide, I will give you some idea about how to implement Shieldon Firewall on your Yii application.
 
 ![Firewall in Yii Framework](https://shieldon.io/images/home/yii-framework-firewall.png)
@@ -30,6 +31,8 @@ require __DIR__ . '/../vendor/yiisoft/yii2/Yii.php';
 ```
 
 Add the following code:
+
+Example:
 
 ```php
 /*
@@ -66,6 +69,8 @@ Create a controller named `FirewallPanelController`.
 
 The content would be the code below:
 
+Example:
+
 ```php
 <?php
 
@@ -98,6 +103,8 @@ class FirewallController extends Controller
 
 Make sure that `enablePrettyUrl` is true in your `config/web.php`
 
+Example:
+
 ```php
 'urlManager' => [
     'enablePrettyUrl' => true,
@@ -111,12 +118,12 @@ Make sure that `enablePrettyUrl` is true in your `config/web.php`
 
 That's it.
 
-You can access the Firewall Panel by `/firewall/panel/`, to see the page, go to this URL in your browser.
+You can access the Firewall Panel by `/firewall-panel`, to see the page, go to this URL in your browser.
 
 ## Controll Panel
 
 ```bash
-https://yourwebsite.com/firewall/panel/
+https://yourwebsite.com/firewall-panel
 ```
 
 The default login is `shieldon_user` and `password` is `shieldon_pass`. After logging in the Firewall Panel, the first thing you need to do is to change the login and password.
