@@ -1,4 +1,25 @@
-## MVC Skeleton
+Zend framework officially provides two types of skeleton - Zend MVC and Zend Expressive.
+
+No matter which skeleton you are using, this guide might give you some ideas on how to implement Shieldon Firewall, not sure which way is considered THE best practice to Zend framework, you just pick one you prefer.
+
+![Firewall in Zend Framework](https://shieldon.io/images/home/zend-framework-firewall.png)
+
+## Installation
+
+Use PHP Composer:
+
+```php
+composer require shieldon/shieldon ^2
+```
+
+This will also install dependencies built for Shieldon:
+
+- [shieldon/psr-http](https://github.com/terrylinooo/psr-http) The PSR-7, 15, 17 Implementation with full documented and well tested.
+- [shieldon/event-dispatcher](https://github.com/terrylinooo/event-dispatcher) The simplest event dispatcher.
+- [shieldon/web-security](https://github.com/terrylinooo/web-security) The collection of functions about web security.
+- [shieldon/messenger](https://github.com/terrylinooo/messenger) The collection of modules of sending message to third-party API or service, such as Telegram, Line, RocketChat, Slack, SendGrid, MailGun and more...
+
+## Implementing
 
 I am not sure how old version of Zend framework you are using, therefore I decide to get rid of middleware to make sure this guide will work with the most versions of Zend.
 
@@ -100,7 +121,6 @@ Controller\FirewallController::class => InvokableFactory::class,
 ```
 
 That's it.
-
 
 ## Control Panel
 
