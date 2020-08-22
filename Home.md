@@ -14,15 +14,3 @@ There are some step-by-step installation guides that lead you implementing Shiel
 | [FatFree](https://github.com/terrylinooo/shieldon/wiki/FatFree-Framework) | [CodeIgniter 3](https://github.com/terrylinooo/shieldon/wiki/CodeIgniter-3-Framework)<br />[CodeIgniter 4](https://github.com/terrylinooo/shieldon/wiki/CodeIgniter-4-Framework) | [Yii 2](https://github.com/terrylinooo/shieldon/wiki/Yii-2-Framework) | [Zend MVC](https://github.com/terrylinooo/shieldon/wiki/Zend-Framework-MVC)<br />[Zend Expressive](https://github.com/terrylinooo/shieldon/wiki/Zend-Framework-Expressive) |
 | ![Firewall in Slim](https://shieldon.io/images/home/slim-framework-firewall.png) | ![Firewall in Fuel](https://shieldon.io/images/home/fuel-framework-firewall.png)
 | [Slim 3](https://github.com/terrylinooo/shieldon/wiki/Slim-3-Framework)<br />[Slim 4](https://github.com/terrylinooo/shieldon/wiki/Slim-3-Framework) | [Fuel](https://github.com/terrylinooo/shieldon/wiki/Fuel-Framework)
-
-- [Laravel](https://shieldon.io/en/guide/laravel.html)
-- [Symfony](https://shieldon.io/en/guide/symfony.html)
-- [CodeIgniter](https://shieldon.io/en/guide/codeigniter.html)
-- [CakePHP](https://shieldon.io/en/guide/cakephp.html)
-- [Yii](https://shieldon.io/en/guide/yii.html)
-- [Zend](https://shieldon.io/en/guide/zend.html)
-- [Slim](https://shieldon.io/en/guide/slim.html)
-- [Fat-Free](https://shieldon.io/en/guide/fatfree.html)
-- [Fuel](https://shieldon.io/en/guide/fuel.html)
-- [PHPixie](https://shieldon.io/en/guide/phpixie.html)
-
