@@ -1,6 +1,11 @@
+- [Screenshots](https://github.com/terrylinooo/shieldon/wiki/Screenshots)
+- [Contributing](https://github.com/terrylinooo/shieldon/wiki/Contributing)
+- [Translation](https://github.com/terrylinooo/shieldon/wiki/Transations)
+- [Kernel APIs](https://github.com/terrylinooo/shieldon/wiki/Kernel-APIs)
+
 There are some step-by-step installation guides that lead you implementing Shieldon firewall on your PHP application. Choose a framework you are using.
 
-|   |   |   |   |
+|  |   |   |   |
 | --- | --- | --- | --- |
 | ![Firewall in Laravel](https://shieldon.io/images/home/laravel-framework-firewall.png) | ![Firewall in CakePHP](https://shieldon.io/images/home/cakephp-framework-firewall.png) | ![Firewall in Symfony](https://shieldon.io/images/home/symfony-framework-firewall.png) | ![Firewall in PHPixie](https://shieldon.io/images/home/phpixie-framework-firewall.png) | 
 | [Laravel 5, 6](https://github.com/terrylinooo/shieldon/wiki/Laravel-Framework) | [CakePHP 3](https://github.com/terrylinooo/shieldon/wiki/CakePHP-Framework) | [Symfony](https://github.com/terrylinooo/shieldon/wiki/Symfony-Framework)  | [PHPixie](https://github.com/terrylinooo/shieldon/wiki/PHPixie-Framework) |
