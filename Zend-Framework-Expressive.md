@@ -1,6 +1,6 @@
-Zend framework officially provides two types of skeleton - Zend MVC and Zend Expressive.
+Zend framework officially provides two types of skeleton - [Zend MVC](https://github.com/terrylinooo/shieldon/wiki/Zend-Framework-MVC) and Zend Expressive.
 
-No matter which skeleton you are using, this guide might give you some ideas on how to implement Shieldon Firewall, not sure which way is considered best practice to Zend, you can pick one you prefer.
+No matter which skeleton you are using, this guide might give you some ideas on how to implement Shieldon Firewall, not sure which way is considered the best practice to Zend, you can pick one you prefer.
 
 ![Firewall in Zend Framework](https://shieldon.io/images/home/zend-framework-firewall.png)
 
