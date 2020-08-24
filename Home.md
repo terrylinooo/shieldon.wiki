@@ -2,7 +2,11 @@
 - [Screenshots](https://github.com/terrylinooo/shieldon/wiki/Screenshots)
 - [Contributing](https://github.com/terrylinooo/shieldon/wiki/Contributing)
 - [Translation](https://github.com/terrylinooo/shieldon/wiki/Transations)
+
+Public APIs
+
 - [Kernel APIs](https://github.com/terrylinooo/shieldon/wiki/Kernel-APIs)
+- [Panel APIs](https://github.com/terrylinooo/shieldon/wiki/Panel-APIs)
 
 There are some step-by-step installation guides that lead you implementing Shieldon firewall on your PHP application. Choose a framework you are using.
 
