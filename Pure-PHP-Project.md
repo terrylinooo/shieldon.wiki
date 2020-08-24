@@ -8,7 +8,7 @@ Use PHP Composer:
 composer require shieldon/shieldon ^2
 ```
 
-Make sure your project supports pretty URL, then you can use the following code, the position if after Composer autoloader:
+Make sure your project supports pretty URL, then you can use the following code, the position is just after Composer autoloader:
 
 Example:
 
