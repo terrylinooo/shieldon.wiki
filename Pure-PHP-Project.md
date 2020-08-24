@@ -19,7 +19,7 @@ require_once(__DIR__.'/../vendor/autoload.php');
 $shieldon = new \Shieldon\Firewall\Integration\Bootstrap();
 $shieldon->run();
 
-// ... you code.
+// ... your code.
 ```
 
 That's it.
