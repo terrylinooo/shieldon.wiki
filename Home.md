@@ -1,22 +1,39 @@
+<p align="center"><img src="https://raw.githubusercontent.com/terrylinooo/shieldon/3.x/docs/images/logo.svg" alt="Shieldon" width="120"></p>
 
-- [Screenshots](https://github.com/terrylinooo/shieldon/wiki/Screenshots)
-- [Contributing](https://github.com/terrylinooo/shieldon/wiki/Contributing)
-- [Translation](https://github.com/terrylinooo/shieldon/wiki/Transations)
+> **This wiki described Shieldon 2.x and is no longer maintained.** The documentation for Shieldon 3.x is at **[terrylinooo.github.io/shieldon](https://terrylinooo.github.io/shieldon/)**, in 15 languages. Moving a 2.x setup to 3.x: [UPGRADE.md](https://github.com/terrylinooo/shieldon/blob/3.x/UPGRADE.md).
 
-### Public APIs
+Shieldon 3.x is a web application firewall for PHP with first-class Laravel integration. Its core,
+`Shieldon\Core`, needs only PHP and PSR interfaces, so it also runs in any other PHP application.
 
-- [Kernel APIs](https://github.com/terrylinooo/shieldon/wiki/Kernel-APIs)
-- [Panel APIs](https://github.com/terrylinooo/shieldon/wiki/Panel-APIs)
+## Documentation
 
-### Guides
+- **Index:** [All documents](https://terrylinooo.github.io/shieldon/3.x/)
+- **Languages:** [English](https://terrylinooo.github.io/shieldon/) · [繁體中文](https://terrylinooo.github.io/shieldon/zh-tw/) · [简体中文](https://terrylinooo.github.io/shieldon/zh-cn/) · [日本語](https://terrylinooo.github.io/shieldon/ja/) · [한국어](https://terrylinooo.github.io/shieldon/ko/) · [Français](https://terrylinooo.github.io/shieldon/fr/) · [Deutsch](https://terrylinooo.github.io/shieldon/de/) · [Español](https://terrylinooo.github.io/shieldon/es/) · [Português](https://terrylinooo.github.io/shieldon/pt/) · [Italiano](https://terrylinooo.github.io/shieldon/it/) · [Русский](https://terrylinooo.github.io/shieldon/ru/) · [Türkçe](https://terrylinooo.github.io/shieldon/tr/) · [Tiếng Việt](https://terrylinooo.github.io/shieldon/vi/) · [Bahasa Indonesia](https://terrylinooo.github.io/shieldon/id/) · [العربية](https://terrylinooo.github.io/shieldon/ar/)
 
-There are some step-by-step installation guides that lead you implementing Shieldon firewall on your PHP application. Choose a framework you are using.
+### Getting started
 
-|  |   |   |   |
-| --- | --- | --- | --- |
-| ![Firewall in Laravel](https://shieldon.io/images/home/laravel-framework-firewall.png) | ![Firewall in CakePHP](https://shieldon.io/images/home/cakephp-framework-firewall.png) | ![Firewall in Symfony](https://shieldon.io/images/home/symfony-framework-firewall.png) | ![Firewall in PHPixie](https://shieldon.io/images/home/phpixie-framework-firewall.png) | 
-| [Laravel 5, 6](https://github.com/terrylinooo/shieldon/wiki/Laravel-Framework) | [CakePHP 3](https://github.com/terrylinooo/shieldon/wiki/CakePHP-Framework) | [Symfony](https://github.com/terrylinooo/shieldon/wiki/Symfony-Framework)  | [PHPixie](https://github.com/terrylinooo/shieldon/wiki/PHPixie-Framework) |
-| ![Firewall in FatFree](https://shieldon.io/images/home/fatfree-framework-firewall.png) | ![Firewall in CodeIgniterr](https://shieldon.io/images/home/codeigniter-framework-firewall.png) | ![Firewall in Yii Framework](https://shieldon.io/images/home/yii-framework-firewall.png) | ![Firewall in Zend](https://shieldon.io/images/home/zend-framework-firewall.png) |
-| [FatFree](https://github.com/terrylinooo/shieldon/wiki/FatFree-Framework) | [CodeIgniter 3](https://github.com/terrylinooo/shieldon/wiki/CodeIgniter-3-Framework)<br />[CodeIgniter 4](https://github.com/terrylinooo/shieldon/wiki/CodeIgniter-4-Framework) | [Yii 2](https://github.com/terrylinooo/shieldon/wiki/Yii-2-Framework) | [Zend MVC](https://github.com/terrylinooo/shieldon/wiki/Zend-Framework-MVC)<br />[Zend Expressive](https://github.com/terrylinooo/shieldon/wiki/Zend-Framework-Expressive) |
-| ![Firewall in Slim](https://shieldon.io/images/home/slim-framework-firewall.png) | ![Firewall in Fuel](https://shieldon.io/images/home/fuel-framework-firewall.png) | - |
-| [Slim 3](https://github.com/terrylinooo/shieldon/wiki/Slim-3-Framework)<br />[Slim 4](https://github.com/terrylinooo/shieldon/wiki/Slim-3-Framework) | [Fuel](https://github.com/terrylinooo/shieldon/wiki/Fuel-Framework) | [Pure PHP project](https://github.com/terrylinooo/shieldon/wiki/Pure-PHP-Project)
+- [Installation](https://terrylinooo.github.io/shieldon/3.x/installation.html)
+- [How it works](https://terrylinooo.github.io/shieldon/3.x/how-it-works.html)
+- [Configuration](https://terrylinooo.github.io/shieldon/3.x/configuration.html)
+- [Without Laravel](https://terrylinooo.github.io/shieldon/3.x/without-laravel.html) (plain PHP, WordPress and other frameworks)
+
+### Protection
+
+- [Rule components](https://terrylinooo.github.io/shieldon/3.x/rule-components.html) · [Honeypot](https://terrylinooo.github.io/shieldon/3.x/honeypot.html) · [Scanner probes](https://terrylinooo.github.io/shieldon/3.x/scanner-probes.html)
+- [Ban requests made for other sites](https://terrylinooo.github.io/shieldon/3.x/cross-site-bans.html) · [The JavaScript cookie](https://terrylinooo.github.io/shieldon/3.x/javascript-cookie.html) · [CAPTCHA drivers](https://terrylinooo.github.io/shieldon/3.x/captcha.html)
+
+### Operations
+
+- [Alerts](https://terrylinooo.github.io/shieldon/3.x/alerts.html) · [Edge firewalls](https://terrylinooo.github.io/shieldon/3.x/edge-firewalls.html) · [Blocking on the server with fail2ban](https://terrylinooo.github.io/shieldon/3.x/fail2ban.html)
+- [Running on several servers](https://terrylinooo.github.io/shieldon/3.x/several-servers.html) · [Known limitations](https://terrylinooo.github.io/shieldon/3.x/known-limitations.html)
+
+### Admin panel and automation
+
+- [Admin panel](https://terrylinooo.github.io/shieldon/3.x/admin-panel.html) · [Panel accounts](https://terrylinooo.github.io/shieldon/3.x/panel-accounts.html)
+- [REST API](https://terrylinooo.github.io/shieldon/3.x/api.html) · [AI agents and MCP](https://terrylinooo.github.io/shieldon/3.x/mcp.html) · [Artisan commands and the facade](https://terrylinooo.github.io/shieldon/3.x/artisan.html)
+- [Extending](https://terrylinooo.github.io/shieldon/3.x/extending.html)
+
+## Releases
+
+- [CHANGELOG.md](https://github.com/terrylinooo/shieldon/blob/3.x/CHANGELOG.md): the changes in each release
+- [UPGRADE.md](https://github.com/terrylinooo/shieldon/blob/3.x/UPGRADE.md): moving from 2.x to 3.x, starting with `php artisan shieldon:migrate-config`
